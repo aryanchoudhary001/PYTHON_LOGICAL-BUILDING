@@ -12,3 +12,28 @@ for i in range(n):
     c = a + b
     a = b
     b = c
+    
+"""Easy Explanation
+
+Fibonacci series starts with 0 and 1.
+
+Each next number = sum of previous two numbers.
+
+Variables used:
+
+a → first number
+
+b → second number
+
+c → next number
+
+Example
+
+Input:
+
+Enter number of terms: 7
+
+Output:
+
+Fibonacci Series:
+0 1 1 2 3 5 8"""
