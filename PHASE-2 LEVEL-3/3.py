@@ -1,3 +1,4 @@
+#Print all numbers between a and b divisible by 7.
 # Input from user
 a = int(input("Enter starting number (a): "))
 b = int(input("Enter ending number (b): "))
