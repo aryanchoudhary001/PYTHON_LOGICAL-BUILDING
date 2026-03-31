@@ -1,0 +1,14 @@
+#Find nth Fibonacci number recursively.
+def fibonacci(n):
+    if n == 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+
+# Input
+n = int(input("Enter n: "))
+
+# Output
+print("Nth Fibonacci number:", fibonacci(n))
