@@ -1,3 +1,4 @@
+#Print a line of n stars recursively. 
 def print_stars(n):
     if n == 0:
         return
