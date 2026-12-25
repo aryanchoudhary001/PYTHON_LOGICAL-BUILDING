@@ -1,4 +1,4 @@
-a=int(input("enter one side"))
+a=int(input("enterrr one side"))
 b=int(input("enter 2nd side"))
 c=int(input("enter 3rd side"))
 
